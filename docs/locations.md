@@ -78,6 +78,12 @@ The URL below uses `activate` & `call`. It **activates** a number of plugins and
 https://app.remix.live/?#activate=defiexplorer,solidity&call=fileManager//open//contracts/3_Ballot.sol
 ```
 
+To open a file in a subfolder, use its path relative to the workspace root. For example, first create `contracts/examples/Counter.sol` in your active Remix workspace, then open this URL in the same browser profile:
+
+```text
+https://app.remix.live/?#call=fileManager//open//contracts/examples/Counter.sol
+```
+
 To load a specific tutorial in the LearnEth plugin:
 
 ```text
